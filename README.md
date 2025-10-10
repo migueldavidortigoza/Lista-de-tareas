@@ -39,3 +39,6 @@ Las tareas se guardan automáticamente en el navegador usando **localStorage**.
 # 😎 Autor
 
 Desarrollado por **Miguel David Ortigoza** de manera autodidacta aprendiendo programación con la ayuda de **Chatgpt**
+
+
+[ver demo en GitHub Pages](https://migueldavidortigoza.github.io/lista-de-tareas/)
